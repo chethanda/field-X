@@ -6,7 +6,11 @@ import AppNavigator from "./src/navigation/AppNavigator"
 const App = () => {
   return (
     <SafeAreaProvider>
-      <StatusBar barStyle="dark-content" backgroundColor="#F5F8FC" />
+      <StatusBar
+        barStyle="dark-content"
+        backgroundColor="#F5F8FC"
+        translucent={false}
+      />
       <AppNavigator />
     </SafeAreaProvider>
   )

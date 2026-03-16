@@ -10,6 +10,7 @@ import ChangePasswordScreen from "../screens/ChangePasswordScreen"
 import ForgotPasswordScreen from "../screens/ForgotPasswordScreen"
 import MobilisationScreen from "../screens/MobilisationScreen"
 import MarketingScreen from "../screens/MarketingScreen"
+import ExecutiveTimelineScreen from "../screens/ExecutiveTimelineScreen"
 const Stack = createNativeStackNavigator()
 
 const AppNavigator = () => {
@@ -30,6 +31,7 @@ const AppNavigator = () => {
         <Stack.Screen name="ForgotPassword" component={ForgotPasswordScreen} />
         <Stack.Screen name="Mobilisation" component={MobilisationScreen} />
         <Stack.Screen name="MarketingScreen" component={MarketingScreen} />
+        <Stack.Screen name="Executivetimeline" component={ExecutiveTimelineScreen}/>
       </Stack.Navigator>
     </NavigationContainer>
   )

@@ -5,7 +5,6 @@ import {
   TextInput,
   TouchableOpacity,
   StyleSheet,
-  SafeAreaView,
   ActivityIndicator,
   Platform,
   Alert,
@@ -14,11 +13,12 @@ import {
   KeyboardAvoidingView,
   ScrollView,
 } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
 import axios from "axios";
 import Icon from "react-native-vector-icons/Ionicons";
 
 // == API CONFIGURATION ==
-const BASE_URL = Platform.OS === "android" ? "http://10.0.2.2:5000" : "http://127.0.0.1:5000";
+const BASE_URL = Platform.OS === "android" ? "https://angwfm.vishvin.com" : "https://angwfm.vishvin.com";
 
 const ForgotPasswordScreen = ({ navigation }) => {
   const [email, setEmail] = useState("");
@@ -127,8 +127,6 @@ const styles = StyleSheet.create({
   safeArea: {
     flex: 1,
     backgroundColor: "#F0F4F8",
-    // Android Padding for Status Bar (if translucent is true, but we set it false above)
-    paddingTop: Platform.OS === "android" ? StatusBar.currentHeight : 0, 
   },
   container: {
     flex: 1,
